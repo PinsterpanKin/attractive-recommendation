@@ -1,6 +1,6 @@
-# Attractive
+# Short-Video Recommendation System
 
-Attractive is a short-video recommendation engine designed to adapt a feed as someone watches, likes, or skips videos. The first prototype will use a Go HTTP service and a small, playable catalog so that each ranking decision is easy to inspect.
+A personalized short-video recommendation system with behavior-driven ranking, online feedback processing, and a Go-based recommendation serving layer.
 
 ## How it works
 
